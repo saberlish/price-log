@@ -39,3 +39,6 @@ time,price,seller,min_qty_k,stock_k,offers,currency,src
 2026-12-08T12:36:53Z,0.00793,TrustyBlox,500,49980,26,GBP,cloud
 2026-12-08T23:45:43Z,0.00789,TrustyBlox,500,75569,24,GBP,cloud
 2026-12-09T07:59:52Z,0.00785,TrustyBlox,500,62571,21,GBP,cloud
+2026-12-09T23:20:47Z,0.00793,EasyDelivery,5,8020,23,GBP,cloud
+2026-12-09T23:22:48Z,0.00792,Majkyy,200,12500,23,GBP,cloud
+2026-12-09T23:23:48Z,0.00791,Majkyy,200,12500,23,GBP,cloud
