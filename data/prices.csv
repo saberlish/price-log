@@ -65,3 +65,6 @@ time,price,seller,min_qty_k,stock_k,offers,currency,src
 2026-12-18T14:12:56Z,0.00805,BoscoStore,300,9638043,23,GBP,cloud
 2026-12-18T18:55:52Z,0.00725,Labubusupershop,200,50587,24,GBP,cloud
 2026-12-18T18:58:52Z,0.00724,Labubusupershop,200,50587,24,GBP,cloud
+2026-12-18T22:38:25Z,0.00726,BoscoStore,300,9626000,24,GBP,cloud
+2026-12-18T22:40:25Z,0.00725,BoscoStore,300,9615000,24,GBP,cloud
+2026-12-18T22:41:25Z,0.00726,BoscoStore,300,9615000,24,GBP,cloud
